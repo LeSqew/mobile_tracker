@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter analyze *)",
+      "Bash(flutter test *)",
+      "Bash(flutter build *)",
+      "Bash(pkill -f \"flutter_tools.snapshot run -d adb\")",
+      "Bash(flutter devices *)",
+      "Bash(nohup flutter run -d \"adb-001083461002479-2x8qgB._adb-tls-connect._tcp\")",
+      "Bash(disown)"
+    ]
+  }
+}
